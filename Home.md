@@ -4,7 +4,7 @@ Welcome to the Power_Button-Mobile-Game-Controller wiki!
 Power_Button is a stage based button that allows the user to input different levels of power by holding the button.
 The amount of time it takes for the button to move onto the next stage is specified within the update function. On each stage change the stage number increases and the fillColor of the button changes to a different color. It is recommended Power_Buttons stage count does not exceed 5.
 
-###How Do i use it?
+###How do I use it?
 Download the project onto your desktop, Copy the "PowerButton .h/.m" files and paste them into your project. Once that is completed make an instance of the button in your GameScene file and add these variables in the GameScene's interface 
     
     @property (nonatomic) NSTimeInterval lastStageChange;
