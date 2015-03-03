@@ -9,6 +9,7 @@ Download the project onto your desktop, Copy the "PowerButton .h/.m" files and p
     @property (nonatomic) NSTimeInterval lastStageChange;
     @property (nonatomic) NSTimeInterval lastUpdateTimeInterval;
 add this code into the GameScene's update function
+    
     // Handle time delta.
         // If we drop below 60fps, we still want everything to move the same distance.
         CFTimeInterval timeSinceLast = currentTime - self.lastUpdateTimeInterval;
@@ -18,6 +19,7 @@ add this code into the GameScene's update function
             self.lastUpdateTimeInterval = currentTime;
         }
         [self updateWithTimeSinceLastUpdate:timeSinceLast];
+    
 Finally add this Method below the GameScene's update method
     
     - (void)updateWithTimeSinceLastUpdate:(CFTimeInterval)timeSinceLast {
