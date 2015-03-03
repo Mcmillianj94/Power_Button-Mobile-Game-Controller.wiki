@@ -19,6 +19,7 @@ add this code into the GameScene's update function
         }
         [self updateWithTimeSinceLastUpdate:timeSinceLast];
 Finally add this Method below the GameScene's update method
+    
     - (void)updateWithTimeSinceLastUpdate:(CFTimeInterval)timeSinceLast {
         self.lastStageChange += timeSinceLast;
         if (self.lastStageChange > 2) {
