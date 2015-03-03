@@ -6,8 +6,10 @@ The amount of time it takes for the button to move onto the next stage is specif
 
 ###How Do i use it?
 Download the project onto your desktop, Copy the "PowerButton .h/.m" files and paste them into your project. Once that is completed make an instance of the button in your GameScene file and these variables in the GameScene's interface 
+    
     @property (nonatomic) NSTimeInterval lastStageChange;
     @property (nonatomic) NSTimeInterval lastUpdateTimeInterval;
+    
 add this code into the GameScene's update function
     
     // Handle time delta.
